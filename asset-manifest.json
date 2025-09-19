@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/window-size-finder/static/css/main.16954236.css",
+    "main.js": "/window-size-finder/static/js/main.7479d75b.js",
+    "index.html": "/window-size-finder/index.html",
+    "main.16954236.css.map": "/window-size-finder/static/css/main.16954236.css.map",
+    "main.7479d75b.js.map": "/window-size-finder/static/js/main.7479d75b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16954236.css",
+    "static/js/main.7479d75b.js"
+  ]
+}
